@@ -1,4 +1,4 @@
-# snipe1337
+# free-proxy-list
 
 > free proxies, checked on a loop. every 5 minutes. made by ryze.
 
@@ -28,7 +28,7 @@ sources.json  ──▶  fetch_proxies.py  ──▶  raw/       (found, unverif
 ## what's in here
 
 ```text
-snipe1337/
+free-proxy-list/
 ├── raw/                       found, not verified
 │   ├── http.txt               ip:port
 │   ├── https.txt              ip:port
@@ -54,13 +54,13 @@ snipe1337/
 
 ```bash
 # all of them
-curl -s https://raw.githubusercontent.com/snipe1337/snipe1337/main/checked/all.txt
+curl -s https://raw.githubusercontent.com/snipe1337/free-proxy-list/main/checked/all.txt
 
 # just the http ones
-curl -s https://raw.githubusercontent.com/snipe1337/snipe1337/main/checked/http.txt
+curl -s https://raw.githubusercontent.com/snipe1337/free-proxy-list/main/checked/http.txt
 
 # with latency, sorted by how fast they are
-curl -s https://raw.githubusercontent.com/snipe1337/snipe1337/main/checked/detailed.txt
+curl -s https://raw.githubusercontent.com/snipe1337/free-proxy-list/main/checked/detailed.txt
 ```
 
 using one:

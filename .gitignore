@@ -1,0 +1,5 @@
+checker/target/
+__pycache__/
+*.pyc
+.venv/
+venv/

@@ -1,0 +1,65 @@
+name: update
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snipe1337-update
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      RAW_LIMIT: "50000"
+      CHECK_CONCURRENCY: "4096"
+      CHECK_URL: "http://api.ipify.org/"
+
+    steps:
+      - name: checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+
+      - name: setup python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: install deps
+        run: pip install -r requirements.txt
+
+      - name: raise fd limit
+        run: |
+          ulimit -n 65536 || true
+          echo "fd limit: $(ulimit -n)"
+
+      - name: build checker
+        working-directory: checker
+        run: cargo build --release --locked
+
+      - name: fetch proxies
+        run: python fetch_proxies.py
+
+      - name: check proxies
+        run: ./checker/target/release/checker.exe
+
+      - name: commit
+        run: |
+          git config user.name "snipe1337"
+          git config user.email "billapapaji@gmail.com"
+          git add -A raw checked
+          if git diff --cached --quiet; then
+            echo "nothing changed"
+            exit 0
+          fi
+          git commit -m "update proxies"
+          git push

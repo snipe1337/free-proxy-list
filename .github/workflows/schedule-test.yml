@@ -1,4 +1,3 @@
-
 name: schedule-test
 
 on:
@@ -15,4 +14,3 @@ jobs:
           echo "Scheduler is working"
           echo "UTC time: $(date -u)"
           echo "Event: $GITHUB_EVENT_NAME"
-=

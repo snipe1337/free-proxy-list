@@ -1,9 +1,6 @@
-
 name: update
 
 on:
-  schedule:
-    - cron: "2,7,12,17,22,27,32,37,42,47,52,57 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -17,8 +14,9 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+
     env:
-      RAW_LIMIT: "50000"
+      RAW_LIMIT: "100000"
       CHECK_CONCURRENCY: "4096"
       CHECK_URL: "http://api.ipify.org/"
 
@@ -39,11 +37,6 @@ jobs:
       - name: install deps
         run: pip install -r projects/requirements.txt
 
-      - name: raise fd limit
-        run: |
-          ulimit -n 65536 || true
-          echo "fd limit: $(ulimit -n)"
-
       - name: build checker
         working-directory: projects/checker
         run: cargo build --release --locked
@@ -54,19 +47,23 @@ jobs:
       - name: check proxies
         run: ./projects/checker/target/release/checker
 
-      - name: commit
+      - name: commit and push
         run: |
           git config user.name "snipe1337"
           git config user.email "billapapaji@gmail.com"
+
           git add -A proxies
+
           if git diff --cached --quiet; then
             echo "nothing changed"
             exit 0
           fi
+
           alive=$(wc -l < proxies/checked/all.txt)
           http=$(wc -l < proxies/checked/http.txt)
           s4=$(wc -l < proxies/checked/socks4.txt)
           s5=$(wc -l < proxies/checked/socks5.txt)
+
           {
             echo "update proxies"
             echo
@@ -74,5 +71,10 @@ jobs:
             echo
             git diff --cached --stat -- proxies
           } > "$RUNNER_TEMP/commit_msg.txt"
+
           git commit -F "$RUNNER_TEMP/commit_msg.txt"
-          git push
+
+          git fetch origin main
+          git merge -X ours origin/main --no-edit
+
+          git push origin HEAD:main

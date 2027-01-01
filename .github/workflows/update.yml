@@ -16,7 +16,7 @@ jobs:
     timeout-minutes: 20
 
     env:
-      RAW_LIMIT: "100000"
+      RAW_LIMIT: "130000"
       CHECK_CONCURRENCY: "4096"
       CHECK_URL: "http://api.ipify.org/"
 

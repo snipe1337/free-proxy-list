@@ -112,7 +112,7 @@ print(r.text)
 
 ## notes
 
-- `proxies/raw/` holds the first `50000` unique entries per protocol out of a much bigger pool.
+- `proxies/raw/` holds the first `130000` unique entries per protocol out of a much bigger pool.
   the real totals live in `proxies/raw/report.json`.
 - `proxies/checked/http.txt` covers both the http and https source lists. an https proxy is an
   http proxy that also speaks `connect`, and that's what gets probed.

@@ -1,4 +1,4 @@
-checker/target/
+projects/checker/target/
 __pycache__/
 *.pyc
 .venv/

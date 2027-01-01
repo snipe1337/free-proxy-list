@@ -513,16 +513,16 @@ impl ProxyCheckerApp {
     }
 
     fn resolve_paths() -> Option<(PathBuf, PathBuf)> {
-        let candidates = [
-            (PathBuf::from("raw/all.txt"), PathBuf::from("checked")),
-            (PathBuf::from("../raw/all.txt"), PathBuf::from("../checked")),
-        ];
-        for (input, out_dir) in candidates {
+        let mut dir = std::env::current_dir().ok()?;
+        loop {
+            let input = dir.join("proxies").join("raw").join("all.txt");
             if input.exists() {
-                return Some((input, out_dir));
+                return Some((input, dir.join("proxies").join("checked")));
+            }
+            if !dir.pop() {
+                return None;
             }
         }
-        None
     }
 
     fn load_proxies(path: &Path) -> std::io::Result<Vec<SocketAddrV4>> {
@@ -556,7 +556,7 @@ impl ProxyCheckerApp {
         let (input_path, outputs_dir) = match Self::resolve_paths() {
             Some(p) => p,
             None => {
-                self.logger.err("missing raw/all.txt");
+                self.logger.err("missing proxies/raw/all.txt");
                 return 1;
             }
         };

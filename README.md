@@ -16,51 +16,57 @@ pull a couple hundred proxy lists off the internet, throw them at a checker, pub
 whatever actually works. then do it again in five minutes.
 
 ```text
-sources.json  ──▶  fetch_proxies.py  ──▶  raw/       (found, unverified)
+projects/sources/sources.json  ──▶  projects/fetch_proxies.py
                                             │
                                             ▼
-                                     checker.exe
+                                      proxies/raw/      (found, unverified)
                                             │
                                             ▼
-                                          checked/    (verified alive)
+                                     projects/checker
+                                            │
+                                            ▼
+                                   proxies/checked/    (verified alive)
 ```
 
 ## what's in here
 
 ```text
 free-proxy-list/
-├── raw/                       found, not verified
-│   ├── http.txt               ip:port
-│   ├── https.txt              ip:port
-│   ├── socks4.txt             ip:port
-│   ├── socks5.txt             ip:port
-│   ├── all.txt                union of the four
-│   └── report.json            per-source stats from the last fetch
-├── checked/                   verified alive right now
-│   ├── http.txt               ip:port
-│   ├── socks4.txt             ip:port
-│   ├── socks5.txt             ip:port
-│   ├── all.txt                union of the three
-│   └── detailed.txt           protocol://ip:port <tab> latency_ms
-├── fetch_proxies.py           the fetcher
-├── checker/                   the checker (rust)
-├── sources/
-│   └── sources.json           208 sources + geonode api
+├── proxies/
+│   ├── raw/                       found, not verified
+│   │   ├── http.txt               ip:port
+│   │   ├── https.txt              ip:port
+│   │   ├── socks4.txt             ip:port
+│   │   ├── socks5.txt             ip:port
+│   │   ├── all.txt                union of the four
+│   │   └── report.json            per-source stats from the last fetch
+│   └── checked/                   verified alive right now
+│       ├── http.txt               ip:port
+│       ├── socks4.txt             ip:port
+│       ├── socks5.txt             ip:port
+│       ├── all.txt                union of the three
+│       └── detailed.txt           protocol://ip:port <tab> latency_ms
+├── projects/
+│   ├── fetch_proxies.py           the fetcher
+│   ├── checker/                   the checker (rust)
+│   ├── requirements.txt
+│   └── sources/
+│       └── sources.json           208 sources + geonode api
 └── .github/workflows/
-    └── update.yml             the 5 minute loop
+    └── update.yml                 the 5 minute loop
 ```
 
 ## grabbing proxies
 
 ```bash
 # all of them
-curl -s https://raw.githubusercontent.com/snipe1337/free-proxy-list/main/checked/all.txt
+curl -s https://raw.githubusercontent.com/snipe1337/free-proxy-list/main/proxies/checked/all.txt
 
 # just the http ones
-curl -s https://raw.githubusercontent.com/snipe1337/free-proxy-list/main/checked/http.txt
+curl -s https://raw.githubusercontent.com/snipe1337/free-proxy-list/main/proxies/checked/http.txt
 
 # with latency, sorted by how fast they are
-curl -s https://raw.githubusercontent.com/snipe1337/free-proxy-list/main/checked/detailed.txt
+curl -s https://raw.githubusercontent.com/snipe1337/free-proxy-list/main/proxies/checked/detailed.txt
 ```
 
 using one:
@@ -80,33 +86,37 @@ print(r.text)
 
 ## how it works
 
-**fetcher** — `fetch_proxies.py`
+**fetcher** — `projects/fetch_proxies.py`
 
-- hits **208 static/api sources** + paginated **geonode api** (219 endpoints) listed in `sources/sources.json`
+- hits **208 static/api sources** + paginated **geonode api** (219 endpoints) listed in `projects/sources/sources.json`
 - `curl_cffi` with chrome tls impersonation, per-host rate limiting, `retry-after` handling
 - parses plain `ip:port`, `protocol://ip:port`, tagged lines, and json schemas
 - drops private / loopback / link-local / multicast / reserved ipv4
-- writes `raw/<protocol>.txt` sorted, `raw/all.txt` as the union, `raw/report.json` for the stats
+- writes `proxies/raw/<protocol>.txt` sorted, `proxies/raw/all.txt` as the union, `proxies/raw/report.json` for the stats
 
-**checker** — `checker/`
+**checker** — `projects/checker/`
 
 - async rust, tokio, `4096` workers, `opt-level = 3`, `lto = true`
 - `2200ms` tcp connect timeout, `4000ms` i/o timeout
 - probes each host end to end against `http://api.ipify.org/` over http, socks5, and socks4
 - reuses the first tcp stream, pre-builds the request bytes, flushes results every `2s`
+- finds `proxies/` by walking up from wherever it is run, so it works from any directory
 
 **loop** — `.github/workflows/update.yml`
 
-- cron `*/5 * * * *`, builds the checker, fetches, checks, commits `raw/` and `checked/`
+- cron `*/5 * * * *`, builds the checker, fetches, checks, commits `proxies/`
 - `concurrency` group with `cancel-in-progress` so runs never pile up
+- every run leaves a commit behind, so the history is a running log of what the
+  lists looked like. each commit message carries the alive count and a diffstat
+  of the proxy files it touched
 
 ## notes
 
-- `raw/` holds the first `50000` unique entries per protocol out of a much bigger pool.
-  the real totals live in `raw/report.json`.
-- `checked/http.txt` covers both the http and https source lists. an https proxy is an
+- `proxies/raw/` holds the first `50000` unique entries per protocol out of a much bigger pool.
+  the real totals live in `proxies/raw/report.json`.
+- `proxies/checked/http.txt` covers both the http and https source lists. an https proxy is an
   http proxy that also speaks `connect`, and that's what gets probed.
 - these are random public nodes. don't send anything you care about through them.
-- `raw/` and `checked/` are rewritten by a machine. don't hand-edit them.
+- `proxies/` is rewritten by a machine. don't hand-edit it.
 
 made by **ryze**.

@@ -478,10 +478,13 @@ class FreeProxyApp:
     async def run(self) -> int:
         self.log.sys("free proxy fetcher - made by ryze")
 
-        raw_dir = Path("raw")
+        project_dir = Path(__file__).resolve().parent
+        repo_root = project_dir.parent
+
+        raw_dir = repo_root / "proxies" / "raw"
         raw_dir.mkdir(parents=True, exist_ok=True)
 
-        sources_file = Path("sources") / "sources.json"
+        sources_file = project_dir / "sources" / "sources.json"
         if not sources_file.exists():
             self.log.error(f"missing {sources_file}")
             return 1

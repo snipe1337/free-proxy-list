@@ -1,18 +1,18 @@
 {
   "author": "made by ryze",
-  "elapsed_sec": 47.67,
+  "elapsed_sec": 43.35,
   "providers_total": 209,
   "providers_succeeded": 209,
   "providers_failed": 0,
   "stats": {
-    "raw_total": 6380684,
-    "unique_total": 152491,
-    "dupes_removed": 6228193,
+    "raw_total": 6386255,
+    "unique_total": 152605,
+    "dupes_removed": 6233650,
     "by_protocol": {
-      "http": 668727,
-      "https": 618775,
-      "socks4": 610284,
-      "socks5": 624502
+      "http": 668903,
+      "https": 618885,
+      "socks4": 610286,
+      "socks5": 624505
     },
     "published": {
       "http": 130000,
@@ -32,7 +32,7 @@
       "bytes": 17387730,
       "valid_count": 665096,
       "unique_count": 665095,
-      "elapsed_sec": 0.47,
+      "elapsed_sec": 4.17,
       "saved_file": null,
       "error": ""
     },
@@ -45,7 +45,7 @@
       "bytes": 17533534,
       "valid_count": 624324,
       "unique_count": 624323,
-      "elapsed_sec": 0.63,
+      "elapsed_sec": 3.23,
       "saved_file": null,
       "error": ""
     },
@@ -58,7 +58,7 @@
       "bytes": 16728683,
       "valid_count": 618500,
       "unique_count": 618499,
-      "elapsed_sec": 4.53,
+      "elapsed_sec": 0.07,
       "saved_file": null,
       "error": ""
     },
@@ -71,7 +71,7 @@
       "bytes": 17131246,
       "valid_count": 610215,
       "unique_count": 610214,
-      "elapsed_sec": 2.88,
+      "elapsed_sec": 2.99,
       "saved_file": null,
       "error": ""
     },
@@ -84,7 +84,7 @@
       "bytes": 5742827,
       "valid_count": 305515,
       "unique_count": 305515,
-      "elapsed_sec": 4.62,
+      "elapsed_sec": 10.02,
       "saved_file": null,
       "error": ""
     },
@@ -97,7 +97,7 @@
       "bytes": 5845319,
       "valid_count": 310902,
       "unique_count": 305477,
-      "elapsed_sec": 7.37,
+      "elapsed_sec": 3.31,
       "saved_file": null,
       "error": ""
     },
@@ -110,7 +110,7 @@
       "bytes": 5845319,
       "valid_count": 310902,
       "unique_count": 305477,
-      "elapsed_sec": 0.08,
+      "elapsed_sec": 5.54,
       "saved_file": null,
       "error": ""
     },
@@ -123,7 +123,7 @@
       "bytes": 4949915,
       "valid_count": 263877,
       "unique_count": 263877,
-      "elapsed_sec": 5.56,
+      "elapsed_sec": 2.1,
       "saved_file": null,
       "error": ""
     },
@@ -136,7 +136,7 @@
       "bytes": 3706767,
       "valid_count": 197886,
       "unique_count": 197886,
-      "elapsed_sec": 0.86,
+      "elapsed_sec": 0.84,
       "saved_file": null,
       "error": ""
     },
@@ -149,7 +149,7 @@
       "bytes": 3703556,
       "valid_count": 197718,
       "unique_count": 197718,
-      "elapsed_sec": 0.91,
+      "elapsed_sec": 6.26,
       "saved_file": null,
       "error": ""
     },
@@ -162,7 +162,7 @@
       "bytes": 3703556,
       "valid_count": 197718,
       "unique_count": 197718,
-      "elapsed_sec": 0.51,
+      "elapsed_sec": 0.3,
       "saved_file": null,
       "error": ""
     },
@@ -175,7 +175,7 @@
       "bytes": 3468081,
       "valid_count": 185535,
       "unique_count": 185535,
-      "elapsed_sec": 0.08,
+      "elapsed_sec": 0.18,
       "saved_file": null,
       "error": ""
     },
@@ -188,7 +188,7 @@
       "bytes": 3091558,
       "valid_count": 164516,
       "unique_count": 164516,
-      "elapsed_sec": 0.03,
+      "elapsed_sec": 1.98,
       "saved_file": null,
       "error": ""
     },
@@ -201,7 +201,7 @@
       "bytes": 3088233,
       "valid_count": 164342,
       "unique_count": 164342,
-      "elapsed_sec": 3.55,
+      "elapsed_sec": 0.37,
       "saved_file": null,
       "error": ""
     },
@@ -214,7 +214,7 @@
       "bytes": 3088233,
       "valid_count": 164342,
       "unique_count": 164342,
-      "elapsed_sec": 3.3,
+      "elapsed_sec": 0.71,
       "saved_file": null,
       "error": ""
     },
@@ -227,7 +227,7 @@
       "bytes": 2946646,
       "valid_count": 157000,
       "unique_count": 157000,
-      "elapsed_sec": 2.39,
+      "elapsed_sec": 0.05,
       "saved_file": null,
       "error": ""
     },
@@ -240,7 +240,7 @@
       "bytes": 1863659,
       "valid_count": 101601,
       "unique_count": 101601,
-      "elapsed_sec": 5.17,
+      "elapsed_sec": 9.1,
       "saved_file": null,
       "error": ""
     },
@@ -253,7 +253,7 @@
       "bytes": 1845372,
       "valid_count": 100645,
       "unique_count": 100644,
-      "elapsed_sec": 2.66,
+      "elapsed_sec": 5.05,
       "saved_file": null,
       "error": ""
     },
@@ -266,7 +266,7 @@
       "bytes": 1647319,
       "valid_count": 89690,
       "unique_count": 89690,
-      "elapsed_sec": 0.02,
+      "elapsed_sec": 0.14,
       "saved_file": null,
       "error": ""
     },
@@ -279,7 +279,7 @@
       "bytes": 9005993,
       "valid_count": 517371,
       "unique_count": 68781,
-      "elapsed_sec": 8.35,
+      "elapsed_sec": 0.41,
       "saved_file": null,
       "error": ""
     },
@@ -292,7 +292,7 @@
       "bytes": 777623,
       "valid_count": 29444,
       "unique_count": 29444,
-      "elapsed_sec": 4.79,
+      "elapsed_sec": 1.8,
       "saved_file": null,
       "error": ""
     },
@@ -305,7 +305,7 @@
       "bytes": 329299,
       "valid_count": 17199,
       "unique_count": 17199,
-      "elapsed_sec": 4.73,
+      "elapsed_sec": 0.77,
       "saved_file": null,
       "error": ""
     },
@@ -318,7 +318,7 @@
       "bytes": 236655,
       "valid_count": 12241,
       "unique_count": 12241,
-      "elapsed_sec": 1.91,
+      "elapsed_sec": 1.28,
       "saved_file": null,
       "error": ""
     },
@@ -331,7 +331,7 @@
       "bytes": 221219,
       "valid_count": 11443,
       "unique_count": 11443,
-      "elapsed_sec": 2.44,
+      "elapsed_sec": 4.93,
       "saved_file": null,
       "error": ""
     },
@@ -344,7 +344,7 @@
       "bytes": 221219,
       "valid_count": 11443,
       "unique_count": 11443,
-      "elapsed_sec": 0.87,
+      "elapsed_sec": 4.95,
       "saved_file": null,
       "error": ""
     },
@@ -354,10 +354,10 @@
       "url": "https://api.openproxylist.xyz/socks5.txt",
       "status": 200,
       "ok": true,
-      "bytes": 219361,
-      "valid_count": 11337,
-      "unique_count": 11337,
-      "elapsed_sec": 0.53,
+      "bytes": 220312,
+      "valid_count": 11388,
+      "unique_count": 11388,
+      "elapsed_sec": 5.25,
       "saved_file": null,
       "error": ""
     },
@@ -370,7 +370,20 @@
       "bytes": 211285,
       "valid_count": 10927,
       "unique_count": 10927,
-      "elapsed_sec": 2.31,
+      "elapsed_sec": 1.51,
+      "saved_file": null,
+      "error": ""
+    },
+    {
+      "protocol": "https",
+      "name": "zloi-user",
+      "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/https.txt",
+      "status": 200,
+      "ok": true,
+      "bytes": 358048,
+      "valid_count": 10917,
+      "unique_count": 10917,
+      "elapsed_sec": 2.1,
       "saved_file": null,
       "error": ""
     },
@@ -383,7 +396,7 @@
       "bytes": 190487,
       "valid_count": 9983,
       "unique_count": 9983,
-      "elapsed_sec": 5.34,
+      "elapsed_sec": 9.15,
       "saved_file": null,
       "error": ""
     },
@@ -396,7 +409,7 @@
       "bytes": 157456,
       "valid_count": 8099,
       "unique_count": 8099,
-      "elapsed_sec": 2.73,
+      "elapsed_sec": 0.6,
       "saved_file": null,
       "error": ""
     },
@@ -409,7 +422,7 @@
       "bytes": 230347,
       "valid_count": 8099,
       "unique_count": 8099,
-      "elapsed_sec": 2.41,
+      "elapsed_sec": 4.51,
       "saved_file": null,
       "error": ""
     },
@@ -422,7 +435,7 @@
       "bytes": 156514,
       "valid_count": 7911,
       "unique_count": 7905,
-      "elapsed_sec": 0.44,
+      "elapsed_sec": 0.11,
       "saved_file": null,
       "error": ""
     },
@@ -435,7 +448,20 @@
       "bytes": 144891,
       "valid_count": 7640,
       "unique_count": 7640,
-      "elapsed_sec": 5.22,
+      "elapsed_sec": 5.33,
+      "saved_file": null,
+      "error": ""
+    },
+    {
+      "protocol": "https",
+      "name": "officialputuid",
+      "url": "https://raw.githubusercontent.com/officialputuid/KangProxy/main/https/https.txt",
+      "status": 200,
+      "ok": true,
+      "bytes": 157029,
+      "valid_count": 7948,
+      "unique_count": 7567,
+      "elapsed_sec": 4.34,
       "saved_file": null,
       "error": ""
     },
@@ -448,20 +474,7 @@
       "bytes": 138513,
       "valid_count": 7175,
       "unique_count": 7175,
-      "elapsed_sec": 0.97,
-      "saved_file": null,
-      "error": ""
-    },
-    {
-      "protocol": "https",
-      "name": "officialputuid",
-      "url": "https://raw.githubusercontent.com/officialputuid/KangProxy/main/https/https.txt",
-      "status": 200,
-      "ok": true,
-      "bytes": 146057,
-      "valid_count": 7375,
-      "unique_count": 7066,
-      "elapsed_sec": 2.08,
+      "elapsed_sec": 0.53,
       "saved_file": null,
       "error": ""
     },
@@ -474,20 +487,7 @@
       "bytes": 131946,
       "valid_count": 6903,
       "unique_count": 6903,
-      "elapsed_sec": 0.22,
-      "saved_file": null,
-      "error": ""
-    },
-    {
-      "protocol": "https",
-      "name": "zloi-user",
-      "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/https.txt",
-      "status": 200,
-      "ok": true,
-      "bytes": 222982,
-      "valid_count": 6813,
-      "unique_count": 6813,
-      "elapsed_sec": 0.36,
+      "elapsed_sec": 0.14,
       "saved_file": null,
       "error": ""
     },
@@ -500,7 +500,7 @@
       "bytes": 142411,
       "valid_count": 7047,
       "unique_count": 6598,
-      "elapsed_sec": 0.11,
+      "elapsed_sec": 0.08,
       "saved_file": null,
       "error": ""
     },
@@ -510,10 +510,10 @@
       "url": "https://api.openproxylist.xyz/http.txt",
       "status": 200,
       "ok": true,
-      "bytes": 119512,
-      "valid_count": 6311,
-      "unique_count": 6311,
-      "elapsed_sec": 7.17,
+      "bytes": 124861,
+      "valid_count": 6584,
+      "unique_count": 6584,
+      "elapsed_sec": 3.93,
       "saved_file": null,
       "error": ""
     },
@@ -523,10 +523,10 @@
       "url": "https://api.openproxylist.xyz/socks4.txt",
       "status": 200,
       "ok": true,
-      "bytes": 120215,
-      "valid_count": 6224,
-      "unique_count": 6224,
-      "elapsed_sec": 0.5,
+      "bytes": 120515,
+      "valid_count": 6239,
+      "unique_count": 6239,
+      "elapsed_sec": 0.74,
       "saved_file": null,
       "error": ""
     },
@@ -539,7 +539,7 @@
       "bytes": 118686,
       "valid_count": 6143,
       "unique_count": 6143,
-      "elapsed_sec": 2.92,
+      "elapsed_sec": 2.0,
       "saved_file": null,
       "error": ""
     },
@@ -552,7 +552,7 @@
       "bytes": 111384,
       "valid_count": 5860,
       "unique_count": 5860,
-      "elapsed_sec": 6.06,
+      "elapsed_sec": 3.94,
       "saved_file": null,
       "error": ""
     },
@@ -565,7 +565,7 @@
       "bytes": 109297,
       "valid_count": 5755,
       "unique_count": 5755,
-      "elapsed_sec": 4.91,
+      "elapsed_sec": 9.16,
       "saved_file": null,
       "error": ""
     },
@@ -578,7 +578,7 @@
       "bytes": 102712,
       "valid_count": 5422,
       "unique_count": 5419,
-      "elapsed_sec": 3.23,
+      "elapsed_sec": 5.07,
       "saved_file": null,
       "error": ""
     },
@@ -591,7 +591,7 @@
       "bytes": 101099,
       "valid_count": 5303,
       "unique_count": 5303,
-      "elapsed_sec": 0.03,
+      "elapsed_sec": 2.21,
       "saved_file": null,
       "error": ""
     },
@@ -604,7 +604,7 @@
       "bytes": 99706,
       "valid_count": 5225,
       "unique_count": 5225,
-      "elapsed_sec": 0.11,
+      "elapsed_sec": 9.44,
       "saved_file": null,
       "error": ""
     },
@@ -617,7 +617,7 @@
       "bytes": 99706,
       "valid_count": 5225,
       "unique_count": 5225,
-      "elapsed_sec": 0.19,
+      "elapsed_sec": 0.11,
       "saved_file": null,
       "error": ""
     },
@@ -630,7 +630,7 @@
       "bytes": 130070,
       "valid_count": 5024,
       "unique_count": 5024,
-      "elapsed_sec": 8.04,
+      "elapsed_sec": 3.92,
       "saved_file": null,
       "error": ""
     },
@@ -643,7 +643,7 @@
       "bytes": 101052,
       "valid_count": 5019,
       "unique_count": 5019,
-      "elapsed_sec": 4.72,
+      "elapsed_sec": 0.01,
       "saved_file": null,
       "error": ""
     },
@@ -656,7 +656,7 @@
       "bytes": 95021,
       "valid_count": 4909,
       "unique_count": 4866,
-      "elapsed_sec": 8.12,
+      "elapsed_sec": 0.13,
       "saved_file": null,
       "error": ""
     },
@@ -669,7 +669,7 @@
       "bytes": 85846,
       "valid_count": 4539,
       "unique_count": 4539,
-      "elapsed_sec": 1.7,
+      "elapsed_sec": 2.17,
       "saved_file": null,
       "error": ""
     },
@@ -682,7 +682,7 @@
       "bytes": 87557,
       "valid_count": 4528,
       "unique_count": 4528,
-      "elapsed_sec": 3.49,
+      "elapsed_sec": 0.01,
       "saved_file": null,
       "error": ""
     },
@@ -695,7 +695,7 @@
       "bytes": 87557,
       "valid_count": 4528,
       "unique_count": 4528,
-      "elapsed_sec": 2.99,
+      "elapsed_sec": 0.07,
       "saved_file": null,
       "error": ""
     },
@@ -705,10 +705,10 @@
       "url": "https://raw.githubusercontent.com/dpangestuw/Free-Proxy/main/http_proxies.txt",
       "status": 200,
       "ok": true,
-      "bytes": 128528,
-      "valid_count": 4931,
-      "unique_count": 4402,
-      "elapsed_sec": 0.28,
+      "bytes": 128816,
+      "valid_count": 4943,
+      "unique_count": 4377,
+      "elapsed_sec": 0.21,
       "saved_file": null,
       "error": ""
     },
@@ -721,7 +721,7 @@
       "bytes": 81722,
       "valid_count": 4324,
       "unique_count": 4324,
-      "elapsed_sec": 12.76,
+      "elapsed_sec": 10.06,
       "saved_file": null,
       "error": ""
     },
@@ -734,7 +734,7 @@
       "bytes": 71881,
       "valid_count": 3708,
       "unique_count": 3708,
-      "elapsed_sec": 0.4,
+      "elapsed_sec": 0.29,
       "saved_file": null,
       "error": ""
     },
@@ -760,7 +760,7 @@
       "bytes": 57499,
       "valid_count": 3184,
       "unique_count": 3184,
-      "elapsed_sec": 0.08,
+      "elapsed_sec": 0.05,
       "saved_file": null,
       "error": ""
     },
@@ -770,10 +770,10 @@
       "url": "https://raw.githubusercontent.com/dpangestuw/Free-Proxy/main/socks4_proxies.txt",
       "status": 200,
       "ok": true,
-      "bytes": 104396,
-      "valid_count": 3686,
-      "unique_count": 3142,
-      "elapsed_sec": 2.31,
+      "bytes": 105028,
+      "valid_count": 3709,
+      "unique_count": 3156,
+      "elapsed_sec": 1.47,
       "saved_file": null,
       "error": ""
     },
@@ -786,7 +786,7 @@
       "bytes": 60921,
       "valid_count": 3098,
       "unique_count": 3098,
-      "elapsed_sec": 0.95,
+      "elapsed_sec": 0.02,
       "saved_file": null,
       "error": ""
     },
@@ -799,7 +799,7 @@
       "bytes": 59347,
       "valid_count": 3064,
       "unique_count": 3064,
-      "elapsed_sec": 1.53,
+      "elapsed_sec": 0.38,
       "saved_file": null,
       "error": ""
     },
@@ -812,7 +812,7 @@
       "bytes": 57539,
       "valid_count": 3035,
       "unique_count": 3035,
-      "elapsed_sec": 0.41,
+      "elapsed_sec": 0.31,
       "saved_file": null,
       "error": ""
     },
@@ -825,7 +825,7 @@
       "bytes": 57126,
       "valid_count": 3009,
       "unique_count": 3009,
-      "elapsed_sec": 10.45,
+      "elapsed_sec": 11.25,
       "saved_file": null,
       "error": ""
     },
@@ -838,7 +838,7 @@
       "bytes": 55877,
       "valid_count": 2925,
       "unique_count": 2925,
-      "elapsed_sec": 4.41,
+      "elapsed_sec": 2.08,
       "saved_file": null,
       "error": ""
     },
@@ -851,7 +851,7 @@
       "bytes": 75031,
       "valid_count": 3820,
       "unique_count": 2918,
-      "elapsed_sec": 4.42,
+      "elapsed_sec": 7.18,
       "saved_file": null,
       "error": ""
     },
@@ -864,20 +864,7 @@
       "bytes": 52172,
       "valid_count": 2742,
       "unique_count": 2742,
-      "elapsed_sec": 5.28,
-      "saved_file": null,
-      "error": ""
-    },
-    {
-      "protocol": "socks5",
-      "name": "dpangestuw",
-      "url": "https://raw.githubusercontent.com/dpangestuw/Free-Proxy/main/socks5_proxies.txt",
-      "status": 200,
-      "ok": true,
-      "bytes": 87344,
-      "valid_count": 3084,
-      "unique_count": 2691,
-      "elapsed_sec": 0.05,
+      "elapsed_sec": 2.18,
       "saved_file": null,
       "error": ""
     },
@@ -890,7 +877,7 @@
       "bytes": 51511,
       "valid_count": 2684,
       "unique_count": 2684,
-      "elapsed_sec": 5.16,
+      "elapsed_sec": 0.42,
       "saved_file": null,
       "error": ""
     },
@@ -903,7 +890,7 @@
       "bytes": 50542,
       "valid_count": 2660,
       "unique_count": 2660,
-      "elapsed_sec": 6.05,
+      "elapsed_sec": 7.15,
       "saved_file": null,
       "error": ""
     },
@@ -916,7 +903,7 @@
       "bytes": 50542,
       "valid_count": 2660,
       "unique_count": 2660,
-      "elapsed_sec": 0.37,
+      "elapsed_sec": 11.35,
       "saved_file": null,
       "error": ""
     },
@@ -929,7 +916,20 @@
       "bytes": 53837,
       "valid_count": 2641,
       "unique_count": 2641,
-      "elapsed_sec": 5.58,
+      "elapsed_sec": 0.66,
+      "saved_file": null,
+      "error": ""
+    },
+    {
+      "protocol": "socks5",
+      "name": "dpangestuw",
+      "url": "https://raw.githubusercontent.com/dpangestuw/Free-Proxy/main/socks5_proxies.txt",
+      "status": 200,
+      "ok": true,
+      "bytes": 86017,
+      "valid_count": 3036,
+      "unique_count": 2640,
+      "elapsed_sec": 0.15,
       "saved_file": null,
       "error": ""
     },
@@ -942,7 +942,7 @@
       "bytes": 48794,
       "valid_count": 2540,
       "unique_count": 2540,
-      "elapsed_sec": 3.33,
+      "elapsed_sec": 0.83,
       "saved_file": null,
       "error": ""
     },
@@ -955,7 +955,7 @@
       "bytes": 48794,
       "valid_count": 2540,
       "unique_count": 2540,
-      "elapsed_sec": 3.65,
+      "elapsed_sec": 0.45,
       "saved_file": null,
       "error": ""
     },
@@ -968,7 +968,7 @@
       "bytes": 48892,
       "valid_count": 2539,
       "unique_count": 2539,
-      "elapsed_sec": 1.95,
+      "elapsed_sec": 1.28,
       "saved_file": null,
       "error": ""
     },
@@ -981,7 +981,7 @@
       "bytes": 47994,
       "valid_count": 2512,
       "unique_count": 2512,
-      "elapsed_sec": 3.16,
+      "elapsed_sec": 6.26,
       "saved_file": null,
       "error": ""
     },
@@ -994,7 +994,7 @@
       "bytes": 47738,
       "valid_count": 2511,
       "unique_count": 2511,
-      "elapsed_sec": 0.81,
+      "elapsed_sec": 3.36,
       "saved_file": null,
       "error": ""
     },
@@ -1007,7 +1007,7 @@
       "bytes": 47396,
       "valid_count": 2501,
       "unique_count": 2501,
-      "elapsed_sec": 0.21,
+      "elapsed_sec": 0.23,
       "saved_file": null,
       "error": ""
     },
@@ -1020,7 +1020,7 @@
       "bytes": 44890,
       "valid_count": 2352,
       "unique_count": 2352,
-      "elapsed_sec": 8.24,
+      "elapsed_sec": 3.82,
       "saved_file": null,
       "error": ""
     },
@@ -1033,7 +1033,7 @@
       "bytes": 44890,
       "valid_count": 2352,
       "unique_count": 2352,
-      "elapsed_sec": 2.13,
+      "elapsed_sec": 2.06,
       "saved_file": null,
       "error": ""
     },
@@ -1046,7 +1046,7 @@
       "bytes": 44825,
       "valid_count": 2348,
       "unique_count": 2348,
-      "elapsed_sec": 6.8,
+      "elapsed_sec": 8.31,
       "saved_file": null,
       "error": ""
     },
@@ -1059,7 +1059,7 @@
       "bytes": 45783,
       "valid_count": 2340,
       "unique_count": 2340,
-      "elapsed_sec": 0.29,
+      "elapsed_sec": 2.24,
       "saved_file": null,
       "error": ""
     },
@@ -1069,10 +1069,10 @@
       "url": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/all.txt",
       "status": 200,
       "ok": true,
-      "bytes": 63775,
-      "valid_count": 2319,
-      "unique_count": 2319,
-      "elapsed_sec": 0.3,
+      "bytes": 62579,
+      "valid_count": 2275,
+      "unique_count": 2275,
+      "elapsed_sec": 0.02,
       "saved_file": null,
       "error": ""
     },
@@ -1085,7 +1085,7 @@
       "bytes": 42728,
       "valid_count": 2236,
       "unique_count": 2236,
-      "elapsed_sec": 1.81,
+      "elapsed_sec": 3.34,
       "saved_file": null,
       "error": ""
     },
@@ -1098,7 +1098,7 @@
       "bytes": 42728,
       "valid_count": 2236,
       "unique_count": 2236,
-      "elapsed_sec": 0.29,
+      "elapsed_sec": 1.26,
       "saved_file": null,
       "error": ""
     },
@@ -1111,7 +1111,7 @@
       "bytes": 41201,
       "valid_count": 2161,
       "unique_count": 2161,
-      "elapsed_sec": 6.12,
+      "elapsed_sec": 2.86,
       "saved_file": null,
       "error": ""
     },
@@ -1124,7 +1124,7 @@
       "bytes": 42020,
       "valid_count": 2155,
       "unique_count": 2155,
-      "elapsed_sec": 10.81,
+      "elapsed_sec": 2.03,
       "saved_file": null,
       "error": ""
     },
@@ -1137,7 +1137,7 @@
       "bytes": 38589,
       "valid_count": 2039,
       "unique_count": 2039,
-      "elapsed_sec": 1.93,
+      "elapsed_sec": 2.06,
       "saved_file": null,
       "error": ""
     },
@@ -1150,7 +1150,7 @@
       "bytes": 38146,
       "valid_count": 2009,
       "unique_count": 2009,
-      "elapsed_sec": 6.96,
+      "elapsed_sec": 6.29,
       "saved_file": null,
       "error": ""
     },
@@ -1163,7 +1163,20 @@
       "bytes": 40679,
       "valid_count": 2004,
       "unique_count": 2004,
-      "elapsed_sec": 0.47,
+      "elapsed_sec": 3.45,
+      "saved_file": null,
+      "error": ""
+    },
+    {
+      "protocol": "http",
+      "name": "zloi-user-connect",
+      "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/connect.txt",
+      "status": 200,
+      "ok": true,
+      "bytes": 56911,
+      "valid_count": 1926,
+      "unique_count": 1926,
+      "elapsed_sec": 8.35,
       "saved_file": null,
       "error": ""
     },
@@ -1176,7 +1189,7 @@
       "bytes": 34484,
       "valid_count": 1801,
       "unique_count": 1801,
-      "elapsed_sec": 0.36,
+      "elapsed_sec": 7.43,
       "saved_file": null,
       "error": ""
     },
@@ -1189,7 +1202,7 @@
       "bytes": 37067,
       "valid_count": 1799,
       "unique_count": 1799,
-      "elapsed_sec": 2.65,
+      "elapsed_sec": 0.89,
       "saved_file": null,
       "error": ""
     },
@@ -1202,7 +1215,7 @@
       "bytes": 48289,
       "valid_count": 1726,
       "unique_count": 1726,
-      "elapsed_sec": 2.66,
+      "elapsed_sec": 0.77,
       "saved_file": null,
       "error": ""
     },
@@ -1215,7 +1228,7 @@
       "bytes": 44592,
       "valid_count": 1911,
       "unique_count": 1609,
-      "elapsed_sec": 1.16,
+      "elapsed_sec": 9.25,
       "saved_file": null,
       "error": ""
     },
@@ -1228,7 +1241,7 @@
       "bytes": 31357,
       "valid_count": 1603,
       "unique_count": 1603,
-      "elapsed_sec": 5.18,
+      "elapsed_sec": 0.5,
       "saved_file": null,
       "error": ""
     },
@@ -1241,7 +1254,7 @@
       "bytes": 32856,
       "valid_count": 1670,
       "unique_count": 1603,
-      "elapsed_sec": 2.51,
+      "elapsed_sec": 0.46,
       "saved_file": null,
       "error": ""
     },
@@ -1254,7 +1267,7 @@
       "bytes": 40839,
       "valid_count": 1591,
       "unique_count": 1591,
-      "elapsed_sec": 5.17,
+      "elapsed_sec": 0.39,
       "saved_file": null,
       "error": ""
     },
@@ -1267,7 +1280,7 @@
       "bytes": 44507,
       "valid_count": 1582,
       "unique_count": 1582,
-      "elapsed_sec": 0.08,
+      "elapsed_sec": 4.98,
       "saved_file": null,
       "error": ""
     },
@@ -1280,7 +1293,7 @@
       "bytes": 28749,
       "valid_count": 1504,
       "unique_count": 1504,
-      "elapsed_sec": 0.31,
+      "elapsed_sec": 1.76,
       "saved_file": null,
       "error": ""
     },
@@ -1293,7 +1306,7 @@
       "bytes": 25663,
       "valid_count": 1325,
       "unique_count": 1325,
-      "elapsed_sec": 5.01,
+      "elapsed_sec": 0.1,
       "saved_file": null,
       "error": ""
     },
@@ -1306,7 +1319,7 @@
       "bytes": 25463,
       "valid_count": 1309,
       "unique_count": 1309,
-      "elapsed_sec": 3.2,
+      "elapsed_sec": 1.64,
       "saved_file": null,
       "error": ""
     },
@@ -1319,7 +1332,7 @@
       "bytes": 642894,
       "valid_count": 1286,
       "unique_count": 1286,
-      "elapsed_sec": 0.33,
+      "elapsed_sec": 0.24,
       "saved_file": null,
       "error": ""
     },
@@ -1332,7 +1345,7 @@
       "bytes": 23899,
       "valid_count": 1231,
       "unique_count": 1231,
-      "elapsed_sec": 4.01,
+      "elapsed_sec": 0.89,
       "saved_file": null,
       "error": ""
     },
@@ -1345,7 +1358,7 @@
       "bytes": 23140,
       "valid_count": 1202,
       "unique_count": 1202,
-      "elapsed_sec": 5.14,
+      "elapsed_sec": 7.45,
       "saved_file": null,
       "error": ""
     },
@@ -1358,20 +1371,7 @@
       "bytes": 30037,
       "valid_count": 1540,
       "unique_count": 1145,
-      "elapsed_sec": 0.53,
-      "saved_file": null,
-      "error": ""
-    },
-    {
-      "protocol": "http",
-      "name": "zloi-user-connect",
-      "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/connect.txt",
-      "status": 200,
-      "ok": true,
-      "bytes": 32732,
-      "valid_count": 1112,
-      "unique_count": 1112,
-      "elapsed_sec": 4.42,
+      "elapsed_sec": 1.4,
       "saved_file": null,
       "error": ""
     },
@@ -1384,7 +1384,7 @@
       "bytes": 19909,
       "valid_count": 1102,
       "unique_count": 1102,
-      "elapsed_sec": 5.06,
+      "elapsed_sec": 0.37,
       "saved_file": null,
       "error": ""
     },
@@ -1397,7 +1397,7 @@
       "bytes": 21486,
       "valid_count": 1098,
       "unique_count": 1098,
-      "elapsed_sec": 0.46,
+      "elapsed_sec": 0.1,
       "saved_file": null,
       "error": ""
     },
@@ -1410,7 +1410,7 @@
       "bytes": 31040,
       "valid_count": 1090,
       "unique_count": 1090,
-      "elapsed_sec": 0.02,
+      "elapsed_sec": 0.03,
       "saved_file": null,
       "error": ""
     },
@@ -1420,23 +1420,10 @@
       "url": "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&protocol=http&proxy_format=ipport&format=text&timeout=20000",
       "status": 200,
       "ok": true,
-      "bytes": 20963,
-      "valid_count": 1051,
-      "unique_count": 1051,
-      "elapsed_sec": 10.54,
-      "saved_file": null,
-      "error": ""
-    },
-    {
-      "protocol": "http",
-      "name": "proxyscrape-gh",
-      "url": "https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/main/proxies/protocols/http/data.txt",
-      "status": 200,
-      "ok": true,
-      "bytes": 26665,
-      "valid_count": 1031,
-      "unique_count": 1031,
-      "elapsed_sec": 4.81,
+      "bytes": 20374,
+      "valid_count": 1023,
+      "unique_count": 1023,
+      "elapsed_sec": 3.81,
       "saved_file": null,
       "error": ""
     },
@@ -1449,7 +1436,7 @@
       "bytes": 30748,
       "valid_count": 1022,
       "unique_count": 1022,
-      "elapsed_sec": 7.37,
+      "elapsed_sec": 3.31,
       "saved_file": null,
       "error": ""
     },
@@ -1462,7 +1449,7 @@
       "bytes": 19513,
       "valid_count": 1004,
       "unique_count": 1004,
-      "elapsed_sec": 4.84,
+      "elapsed_sec": 2.11,
       "saved_file": null,
       "error": ""
     },
@@ -1475,7 +1462,7 @@
       "bytes": 28482,
       "valid_count": 1000,
       "unique_count": 1000,
-      "elapsed_sec": 8.72,
+      "elapsed_sec": 1.63,
       "saved_file": null,
       "error": ""
     },
@@ -1488,7 +1475,7 @@
       "bytes": 28429,
       "valid_count": 1000,
       "unique_count": 1000,
-      "elapsed_sec": 5.02,
+      "elapsed_sec": 0.21,
       "saved_file": null,
       "error": ""
     },
@@ -1501,7 +1488,7 @@
       "bytes": 17934,
       "valid_count": 1000,
       "unique_count": 1000,
-      "elapsed_sec": 7.87,
+      "elapsed_sec": 0.03,
       "saved_file": null,
       "error": ""
     },
@@ -1514,7 +1501,7 @@
       "bytes": 18808,
       "valid_count": 976,
       "unique_count": 976,
-      "elapsed_sec": 0.1,
+      "elapsed_sec": 2.27,
       "saved_file": null,
       "error": ""
     },
@@ -1527,7 +1514,7 @@
       "bytes": 18682,
       "valid_count": 968,
       "unique_count": 968,
-      "elapsed_sec": 1.73,
+      "elapsed_sec": 1.3,
       "saved_file": null,
       "error": ""
     },
@@ -1540,7 +1527,7 @@
       "bytes": 26741,
       "valid_count": 947,
       "unique_count": 947,
-      "elapsed_sec": 0.54,
+      "elapsed_sec": 0.73,
       "saved_file": null,
       "error": ""
     },
@@ -1553,7 +1540,20 @@
       "bytes": 17193,
       "valid_count": 894,
       "unique_count": 894,
-      "elapsed_sec": 1.85,
+      "elapsed_sec": 1.04,
+      "saved_file": null,
+      "error": ""
+    },
+    {
+      "protocol": "http",
+      "name": "proxyscrape-gh",
+      "url": "https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/main/proxies/protocols/http/data.txt",
+      "status": 200,
+      "ok": true,
+      "bytes": 22818,
+      "valid_count": 878,
+      "unique_count": 878,
+      "elapsed_sec": 0.03,
       "saved_file": null,
       "error": ""
     },
@@ -1566,7 +1566,7 @@
       "bytes": 17163,
       "valid_count": 865,
       "unique_count": 865,
-      "elapsed_sec": 0.18,
+      "elapsed_sec": 0.14,
       "saved_file": null,
       "error": ""
     },
@@ -1579,7 +1579,7 @@
       "bytes": 24120,
       "valid_count": 855,
       "unique_count": 855,
-      "elapsed_sec": 3.99,
+      "elapsed_sec": 0.12,
       "saved_file": null,
       "error": ""
     },
@@ -1592,7 +1592,7 @@
       "bytes": 16430,
       "valid_count": 853,
       "unique_count": 853,
-      "elapsed_sec": 5.53,
+      "elapsed_sec": 0.23,
       "saved_file": null,
       "error": ""
     },
@@ -1602,10 +1602,10 @@
       "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/socks4.txt",
       "status": 200,
       "ok": true,
-      "bytes": 24174,
-      "valid_count": 844,
-      "unique_count": 844,
-      "elapsed_sec": 0.43,
+      "bytes": 23809,
+      "valid_count": 832,
+      "unique_count": 832,
+      "elapsed_sec": 0.12,
       "saved_file": null,
       "error": ""
     },
@@ -1618,7 +1618,7 @@
       "bytes": 14976,
       "valid_count": 765,
       "unique_count": 765,
-      "elapsed_sec": 1.65,
+      "elapsed_sec": 2.13,
       "saved_file": null,
       "error": ""
     },
@@ -1631,7 +1631,7 @@
       "bytes": 14773,
       "valid_count": 755,
       "unique_count": 755,
-      "elapsed_sec": 3.08,
+      "elapsed_sec": 0.01,
       "saved_file": null,
       "error": ""
     },
@@ -1644,7 +1644,7 @@
       "bytes": 14314,
       "valid_count": 749,
       "unique_count": 749,
-      "elapsed_sec": 6.03,
+      "elapsed_sec": 7.19,
       "saved_file": null,
       "error": ""
     },
@@ -1657,7 +1657,7 @@
       "bytes": 14354,
       "valid_count": 739,
       "unique_count": 739,
-      "elapsed_sec": 5.74,
+      "elapsed_sec": 1.2,
       "saved_file": null,
       "error": ""
     },
@@ -1670,7 +1670,7 @@
       "bytes": 13913,
       "valid_count": 719,
       "unique_count": 719,
-      "elapsed_sec": 2.8,
+      "elapsed_sec": 0.64,
       "saved_file": null,
       "error": ""
     },
@@ -1683,7 +1683,7 @@
       "bytes": 13973,
       "valid_count": 714,
       "unique_count": 714,
-      "elapsed_sec": 5.23,
+      "elapsed_sec": 1.46,
       "saved_file": null,
       "error": ""
     },
@@ -1696,7 +1696,7 @@
       "bytes": 13677,
       "valid_count": 702,
       "unique_count": 702,
-      "elapsed_sec": 3.61,
+      "elapsed_sec": 0.07,
       "saved_file": null,
       "error": ""
     },
@@ -1709,7 +1709,7 @@
       "bytes": 13275,
       "valid_count": 685,
       "unique_count": 685,
-      "elapsed_sec": 0.32,
+      "elapsed_sec": 0.29,
       "saved_file": null,
       "error": ""
     },
@@ -1722,7 +1722,7 @@
       "bytes": 12780,
       "valid_count": 668,
       "unique_count": 668,
-      "elapsed_sec": 0.18,
+      "elapsed_sec": 0.13,
       "saved_file": null,
       "error": ""
     },
@@ -1735,7 +1735,7 @@
       "bytes": 12977,
       "valid_count": 664,
       "unique_count": 664,
-      "elapsed_sec": 2.36,
+      "elapsed_sec": 0.45,
       "saved_file": null,
       "error": ""
     },
@@ -1748,7 +1748,7 @@
       "bytes": 18601,
       "valid_count": 663,
       "unique_count": 663,
-      "elapsed_sec": 4.67,
+      "elapsed_sec": 4.93,
       "saved_file": null,
       "error": ""
     },
@@ -1761,7 +1761,7 @@
       "bytes": 13024,
       "valid_count": 661,
       "unique_count": 661,
-      "elapsed_sec": 3.07,
+      "elapsed_sec": 0.53,
       "saved_file": null,
       "error": ""
     },
@@ -1774,7 +1774,7 @@
       "bytes": 13007,
       "valid_count": 661,
       "unique_count": 661,
-      "elapsed_sec": 0.01,
+      "elapsed_sec": 0.65,
       "saved_file": null,
       "error": ""
     },
@@ -1787,7 +1787,7 @@
       "bytes": 12287,
       "valid_count": 630,
       "unique_count": 630,
-      "elapsed_sec": 5.57,
+      "elapsed_sec": 0.23,
       "saved_file": null,
       "error": ""
     },
@@ -1800,7 +1800,7 @@
       "bytes": 12300,
       "valid_count": 629,
       "unique_count": 629,
-      "elapsed_sec": 3.99,
+      "elapsed_sec": 0.78,
       "saved_file": null,
       "error": ""
     },
@@ -1813,7 +1813,7 @@
       "bytes": 311894,
       "valid_count": 616,
       "unique_count": 616,
-      "elapsed_sec": 2.74,
+      "elapsed_sec": 0.16,
       "saved_file": null,
       "error": ""
     },
@@ -1826,7 +1826,7 @@
       "bytes": 16001,
       "valid_count": 601,
       "unique_count": 601,
-      "elapsed_sec": 2.1,
+      "elapsed_sec": 2.06,
       "saved_file": null,
       "error": ""
     },
@@ -1839,7 +1839,7 @@
       "bytes": 11432,
       "valid_count": 586,
       "unique_count": 586,
-      "elapsed_sec": 0.55,
+      "elapsed_sec": 0.57,
       "saved_file": null,
       "error": ""
     },
@@ -1852,7 +1852,7 @@
       "bytes": 10603,
       "valid_count": 554,
       "unique_count": 554,
-      "elapsed_sec": 5.1,
+      "elapsed_sec": 7.16,
       "saved_file": null,
       "error": ""
     },
@@ -1865,7 +1865,7 @@
       "bytes": 17582,
       "valid_count": 525,
       "unique_count": 525,
-      "elapsed_sec": 0.1,
+      "elapsed_sec": 0.91,
       "saved_file": null,
       "error": ""
     },
@@ -1878,46 +1878,7 @@
       "bytes": 9789,
       "valid_count": 528,
       "unique_count": 524,
-      "elapsed_sec": 0.8,
-      "saved_file": null,
-      "error": ""
-    },
-    {
-      "protocol": "socks4",
-      "name": "cmahmud",
-      "url": "https://raw.githubusercontent.com/cmahmud/proxies/main/alive/socks4.txt",
-      "status": 200,
-      "ok": true,
-      "bytes": 9994,
-      "valid_count": 514,
-      "unique_count": 514,
-      "elapsed_sec": 0.01,
-      "saved_file": null,
-      "error": ""
-    },
-    {
-      "protocol": "mixed",
-      "name": "geonode-page-01",
-      "url": "https://proxylist.geonode.com/api/proxy-list?limit=500&page=1&sort_by=lastChecked&sort_type=desc",
-      "status": 200,
-      "ok": true,
-      "bytes": 231604,
-      "valid_count": 500,
-      "unique_count": 500,
-      "elapsed_sec": 1.38,
-      "saved_file": null,
-      "error": ""
-    },
-    {
-      "protocol": "socks5",
-      "name": "proxyscrape-gh",
-      "url": "https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/main/proxies/protocols/socks5/data.txt",
-      "status": 200,
-      "ok": true,
-      "bytes": 14177,
-      "valid_count": 499,
-      "unique_count": 499,
-      "elapsed_sec": 2.47,
+      "elapsed_sec": 7.46,
       "saved_file": null,
       "error": ""
     },
@@ -1927,23 +1888,49 @@
       "url": "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&protocol=socks5&proxy_format=ipport&format=text&timeout=20000",
       "status": 200,
       "ok": true,
-      "bytes": 10207,
-      "valid_count": 496,
-      "unique_count": 496,
-      "elapsed_sec": 1.82,
+      "bytes": 10641,
+      "valid_count": 520,
+      "unique_count": 520,
+      "elapsed_sec": 5.94,
+      "saved_file": null,
+      "error": ""
+    },
+    {
+      "protocol": "socks4",
+      "name": "cmahmud",
+      "url": "https://raw.githubusercontent.com/cmahmud/proxies/main/alive/socks4.txt",
+      "status": 200,
+      "ok": true,
+      "bytes": 9997,
+      "valid_count": 514,
+      "unique_count": 514,
+      "elapsed_sec": 0.91,
+      "saved_file": null,
+      "error": ""
+    },
+    {
+      "protocol": "mixed",
+      "name": "geonode-page-01",
+      "url": "https://proxylist.geonode.com/api/proxy-list?limit=500&page=1&sort_by=lastChecked&sort_type=desc",
+      "status": 200,
+      "ok": true,
+      "bytes": 232022,
+      "valid_count": 500,
+      "unique_count": 500,
+      "elapsed_sec": 2.34,
       "saved_file": null,
       "error": ""
     },
     {
       "protocol": "socks5",
-      "name": "zloi-user",
-      "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/socks5.txt",
+      "name": "proxyscrape-gh",
+      "url": "https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/main/proxies/protocols/socks5/data.txt",
       "status": 200,
       "ok": true,
-      "bytes": 13794,
-      "valid_count": 485,
-      "unique_count": 485,
-      "elapsed_sec": 0.5,
+      "bytes": 14155,
+      "valid_count": 498,
+      "unique_count": 498,
+      "elapsed_sec": 3.72,
       "saved_file": null,
       "error": ""
     },
@@ -1956,7 +1943,20 @@
       "bytes": 14593,
       "valid_count": 478,
       "unique_count": 478,
-      "elapsed_sec": 0.55,
+      "elapsed_sec": 0.8,
+      "saved_file": null,
+      "error": ""
+    },
+    {
+      "protocol": "socks5",
+      "name": "zloi-user",
+      "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/socks5.txt",
+      "status": 200,
+      "ok": true,
+      "bytes": 13204,
+      "valid_count": 462,
+      "unique_count": 462,
+      "elapsed_sec": 1.22,
       "saved_file": null,
       "error": ""
     },
@@ -1969,7 +1969,7 @@
       "bytes": 8389,
       "valid_count": 443,
       "unique_count": 443,
-      "elapsed_sec": 0.54,
+      "elapsed_sec": 1.64,
       "saved_file": null,
       "error": ""
     },
@@ -1982,7 +1982,7 @@
       "bytes": 11992,
       "valid_count": 442,
       "unique_count": 442,
-      "elapsed_sec": 3.45,
+      "elapsed_sec": 4.26,
       "saved_file": null,
       "error": ""
     },
@@ -1995,7 +1995,7 @@
       "bytes": 8536,
       "valid_count": 438,
       "unique_count": 438,
-      "elapsed_sec": 5.18,
+      "elapsed_sec": 1.65,
       "saved_file": null,
       "error": ""
     },
@@ -2008,7 +2008,7 @@
       "bytes": 7857,
       "valid_count": 419,
       "unique_count": 419,
-      "elapsed_sec": 0.17,
+      "elapsed_sec": 0.13,
       "saved_file": null,
       "error": ""
     },
@@ -2021,7 +2021,7 @@
       "bytes": 8003,
       "valid_count": 405,
       "unique_count": 405,
-      "elapsed_sec": 0.56,
+      "elapsed_sec": 6.26,
       "saved_file": null,
       "error": ""
     },
@@ -2034,7 +2034,7 @@
       "bytes": 7489,
       "valid_count": 400,
       "unique_count": 400,
-      "elapsed_sec": 0.08,
+      "elapsed_sec": 0.04,
       "saved_file": null,
       "error": ""
     },
@@ -2047,7 +2047,7 @@
       "bytes": 7805,
       "valid_count": 399,
       "unique_count": 399,
-      "elapsed_sec": 0.63,
+      "elapsed_sec": 0.01,
       "saved_file": null,
       "error": ""
     },
@@ -2060,7 +2060,7 @@
       "bytes": 7454,
       "valid_count": 390,
       "unique_count": 390,
-      "elapsed_sec": 10.19,
+      "elapsed_sec": 0.05,
       "saved_file": null,
       "error": ""
     },
@@ -2073,20 +2073,20 @@
       "bytes": 7706,
       "valid_count": 376,
       "unique_count": 376,
-      "elapsed_sec": 0.43,
+      "elapsed_sec": 0.02,
       "saved_file": null,
       "error": ""
     },
     {
       "protocol": "socks5",
-      "name": "monosans",
-      "url": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/socks5.txt",
+      "name": "stormsia",
+      "url": "https://raw.githubusercontent.com/stormsia/proxy-list/main/socks5.txt",
       "status": 200,
       "ok": true,
-      "bytes": 7393,
-      "valid_count": 362,
-      "unique_count": 362,
-      "elapsed_sec": 2.09,
+      "bytes": 16110,
+      "valid_count": 546,
+      "unique_count": 367,
+      "elapsed_sec": 0.07,
       "saved_file": null,
       "error": ""
     },
@@ -2099,7 +2099,20 @@
       "bytes": 6903,
       "valid_count": 352,
       "unique_count": 352,
-      "elapsed_sec": 0.56,
+      "elapsed_sec": 0.42,
+      "saved_file": null,
+      "error": ""
+    },
+    {
+      "protocol": "socks5",
+      "name": "monosans",
+      "url": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/socks5.txt",
+      "status": 200,
+      "ok": true,
+      "bytes": 7166,
+      "valid_count": 350,
+      "unique_count": 350,
+      "elapsed_sec": 0.01,
       "saved_file": null,
       "error": ""
     },
@@ -2112,7 +2125,7 @@
       "bytes": 6669,
       "valid_count": 343,
       "unique_count": 343,
-      "elapsed_sec": 0.05,
+      "elapsed_sec": 3.93,
       "saved_file": null,
       "error": ""
     },
@@ -2125,33 +2138,7 @@
       "bytes": 6557,
       "valid_count": 336,
       "unique_count": 336,
-      "elapsed_sec": 1.68,
-      "saved_file": null,
-      "error": ""
-    },
-    {
-      "protocol": "socks5",
-      "name": "stormsia",
-      "url": "https://raw.githubusercontent.com/stormsia/proxy-list/main/socks5.txt",
-      "status": 200,
-      "ok": true,
-      "bytes": 14618,
-      "valid_count": 498,
-      "unique_count": 334,
-      "elapsed_sec": 1.98,
-      "saved_file": null,
-      "error": ""
-    },
-    {
-      "protocol": "mixed",
-      "name": "themiralay",
-      "url": "https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt",
-      "status": 200,
-      "ok": true,
-      "bytes": 5852,
-      "valid_count": 306,
-      "unique_count": 306,
-      "elapsed_sec": 2.06,
+      "elapsed_sec": 0.02,
       "saved_file": null,
       "error": ""
     },
@@ -2164,7 +2151,7 @@
       "bytes": 5955,
       "valid_count": 305,
       "unique_count": 305,
-      "elapsed_sec": 5.2,
+      "elapsed_sec": 0.16,
       "saved_file": null,
       "error": ""
     },
@@ -2174,10 +2161,10 @@
       "url": "https://free-proxy-list.net/api/free-proxy-list-protocol.txt",
       "status": 200,
       "ok": true,
-      "bytes": 8253,
+      "bytes": 8335,
       "valid_count": 300,
       "unique_count": 300,
-      "elapsed_sec": 2.61,
+      "elapsed_sec": 2.49,
       "saved_file": null,
       "error": ""
     },
@@ -2190,7 +2177,20 @@
       "bytes": 5817,
       "valid_count": 299,
       "unique_count": 299,
-      "elapsed_sec": 2.14,
+      "elapsed_sec": 4.97,
+      "saved_file": null,
+      "error": ""
+    },
+    {
+      "protocol": "mixed",
+      "name": "themiralay",
+      "url": "https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt",
+      "status": 200,
+      "ok": true,
+      "bytes": 5721,
+      "valid_count": 297,
+      "unique_count": 297,
+      "elapsed_sec": 2.13,
       "saved_file": null,
       "error": ""
     },
@@ -2203,7 +2203,20 @@
       "bytes": 5369,
       "valid_count": 283,
       "unique_count": 283,
-      "elapsed_sec": 1.26,
+      "elapsed_sec": 9.26,
+      "saved_file": null,
+      "error": ""
+    },
+    {
+      "protocol": "socks4",
+      "name": "proxyscrape-v4",
+      "url": "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&protocol=socks4&proxy_format=ipport&format=text&timeout=20000",
+      "status": 200,
+      "ok": true,
+      "bytes": 5700,
+      "valid_count": 282,
+      "unique_count": 282,
+      "elapsed_sec": 6.61,
       "saved_file": null,
       "error": ""
     },
@@ -2216,7 +2229,7 @@
       "bytes": 5538,
       "valid_count": 279,
       "unique_count": 279,
-      "elapsed_sec": 2.63,
+      "elapsed_sec": 4.95,
       "saved_file": null,
       "error": ""
     },
@@ -2229,7 +2242,7 @@
       "bytes": 5521,
       "valid_count": 279,
       "unique_count": 279,
-      "elapsed_sec": 1.9,
+      "elapsed_sec": 2.68,
       "saved_file": null,
       "error": ""
     },
@@ -2242,7 +2255,7 @@
       "bytes": 5498,
       "valid_count": 277,
       "unique_count": 277,
-      "elapsed_sec": 0.84,
+      "elapsed_sec": 3.07,
       "saved_file": null,
       "error": ""
     },
@@ -2255,7 +2268,7 @@
       "bytes": 4987,
       "valid_count": 268,
       "unique_count": 268,
-      "elapsed_sec": 6.35,
+      "elapsed_sec": 0.31,
       "saved_file": null,
       "error": ""
     },
@@ -2268,7 +2281,7 @@
       "bytes": 5209,
       "valid_count": 260,
       "unique_count": 260,
-      "elapsed_sec": 3.39,
+      "elapsed_sec": 0.32,
       "saved_file": null,
       "error": ""
     },
@@ -2281,20 +2294,7 @@
       "bytes": 5117,
       "valid_count": 257,
       "unique_count": 257,
-      "elapsed_sec": 3.17,
-      "saved_file": null,
-      "error": ""
-    },
-    {
-      "protocol": "socks4",
-      "name": "proxyscrape-gh",
-      "url": "https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/main/proxies/protocols/socks4/data.txt",
-      "status": 200,
-      "ok": true,
-      "bytes": 7220,
-      "valid_count": 255,
-      "unique_count": 255,
-      "elapsed_sec": 3.34,
+      "elapsed_sec": 0.02,
       "saved_file": null,
       "error": ""
     },
@@ -2307,7 +2307,20 @@
       "bytes": 7672,
       "valid_count": 251,
       "unique_count": 251,
-      "elapsed_sec": 2.23,
+      "elapsed_sec": 5.37,
+      "saved_file": null,
+      "error": ""
+    },
+    {
+      "protocol": "socks4",
+      "name": "proxyscrape-gh",
+      "url": "https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/main/proxies/protocols/socks4/data.txt",
+      "status": 200,
+      "ok": true,
+      "bytes": 7092,
+      "valid_count": 251,
+      "unique_count": 251,
+      "elapsed_sec": 0.79,
       "saved_file": null,
       "error": ""
     },
@@ -2320,7 +2333,7 @@
       "bytes": 5064,
       "valid_count": 250,
       "unique_count": 250,
-      "elapsed_sec": 2.03,
+      "elapsed_sec": 2.9,
       "saved_file": null,
       "error": ""
     },
@@ -2333,20 +2346,7 @@
       "bytes": 4886,
       "valid_count": 247,
       "unique_count": 247,
-      "elapsed_sec": 2.35,
-      "saved_file": null,
-      "error": ""
-    },
-    {
-      "protocol": "socks4",
-      "name": "proxyscrape-v4",
-      "url": "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&protocol=socks4&proxy_format=ipport&format=text&timeout=20000",
-      "status": 200,
-      "ok": true,
-      "bytes": 4716,
-      "valid_count": 232,
-      "unique_count": 232,
-      "elapsed_sec": 0.46,
+      "elapsed_sec": 5.55,
       "saved_file": null,
       "error": ""
     },
@@ -2359,7 +2359,7 @@
       "bytes": 4500,
       "valid_count": 231,
       "unique_count": 231,
-      "elapsed_sec": 1.84,
+      "elapsed_sec": 1.05,
       "saved_file": null,
       "error": ""
     },
@@ -2372,7 +2372,7 @@
       "bytes": 4023,
       "valid_count": 212,
       "unique_count": 212,
-      "elapsed_sec": 0.21,
+      "elapsed_sec": 0.19,
       "saved_file": null,
       "error": ""
     },
@@ -2385,7 +2385,7 @@
       "bytes": 3957,
       "valid_count": 195,
       "unique_count": 195,
-      "elapsed_sec": 0.45,
+      "elapsed_sec": 5.68,
       "saved_file": null,
       "error": ""
     },
@@ -2398,7 +2398,7 @@
       "bytes": 3323,
       "valid_count": 175,
       "unique_count": 173,
-      "elapsed_sec": 3.21,
+      "elapsed_sec": 2.22,
       "saved_file": null,
       "error": ""
     },
@@ -2411,7 +2411,7 @@
       "bytes": 3290,
       "valid_count": 168,
       "unique_count": 168,
-      "elapsed_sec": 2.01,
+      "elapsed_sec": 0.08,
       "saved_file": null,
       "error": ""
     },
@@ -2424,7 +2424,7 @@
       "bytes": 3206,
       "valid_count": 167,
       "unique_count": 167,
-      "elapsed_sec": 0.44,
+      "elapsed_sec": 0.73,
       "saved_file": null,
       "error": ""
     },
@@ -2437,7 +2437,7 @@
       "bytes": 3458,
       "valid_count": 168,
       "unique_count": 165,
-      "elapsed_sec": 3.66,
+      "elapsed_sec": 0.46,
       "saved_file": null,
       "error": ""
     },
@@ -2450,20 +2450,7 @@
       "bytes": 2914,
       "valid_count": 150,
       "unique_count": 150,
-      "elapsed_sec": 0.02,
-      "saved_file": null,
-      "error": ""
-    },
-    {
-      "protocol": "http",
-      "name": "hideip-me",
-      "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/http.txt",
-      "status": 200,
-      "ok": true,
-      "bytes": 4119,
-      "valid_count": 149,
-      "unique_count": 149,
-      "elapsed_sec": 0.33,
+      "elapsed_sec": 0.23,
       "saved_file": null,
       "error": ""
     },
@@ -2476,7 +2463,7 @@
       "bytes": 2575,
       "valid_count": 130,
       "unique_count": 130,
-      "elapsed_sec": 0.41,
+      "elapsed_sec": 9.58,
       "saved_file": null,
       "error": ""
     },
@@ -2489,7 +2476,7 @@
       "bytes": 2142,
       "valid_count": 112,
       "unique_count": 112,
-      "elapsed_sec": 2.47,
+      "elapsed_sec": 0.04,
       "saved_file": null,
       "error": ""
     },
@@ -2502,7 +2489,7 @@
       "bytes": 2039,
       "valid_count": 105,
       "unique_count": 105,
-      "elapsed_sec": 4.22,
+      "elapsed_sec": 0.39,
       "saved_file": null,
       "error": ""
     },
@@ -2515,7 +2502,7 @@
       "bytes": 2077,
       "valid_count": 103,
       "unique_count": 103,
-      "elapsed_sec": 0.98,
+      "elapsed_sec": 2.16,
       "saved_file": null,
       "error": ""
     },
@@ -2528,7 +2515,7 @@
       "bytes": 2115,
       "valid_count": 102,
       "unique_count": 102,
-      "elapsed_sec": 10.56,
+      "elapsed_sec": 10.06,
       "saved_file": null,
       "error": ""
     },
@@ -2541,7 +2528,7 @@
       "bytes": 1833,
       "valid_count": 90,
       "unique_count": 90,
-      "elapsed_sec": 5.62,
+      "elapsed_sec": 9.62,
       "saved_file": null,
       "error": ""
     },
@@ -2554,7 +2541,7 @@
       "bytes": 1833,
       "valid_count": 90,
       "unique_count": 90,
-      "elapsed_sec": 3.08,
+      "elapsed_sec": 4.49,
       "saved_file": null,
       "error": ""
     },
@@ -2567,7 +2554,7 @@
       "bytes": 1551,
       "valid_count": 82,
       "unique_count": 82,
-      "elapsed_sec": 6.98,
+      "elapsed_sec": 5.51,
       "saved_file": null,
       "error": ""
     },
@@ -2580,7 +2567,20 @@
       "bytes": 1349,
       "valid_count": 69,
       "unique_count": 69,
-      "elapsed_sec": 0.1,
+      "elapsed_sec": 5.04,
+      "saved_file": null,
+      "error": ""
+    },
+    {
+      "protocol": "http",
+      "name": "hideip-me",
+      "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/http.txt",
+      "status": 200,
+      "ok": true,
+      "bytes": 1771,
+      "valid_count": 67,
+      "unique_count": 67,
+      "elapsed_sec": 0.29,
       "saved_file": null,
       "error": ""
     },
@@ -2593,7 +2593,7 @@
       "bytes": 1191,
       "valid_count": 63,
       "unique_count": 63,
-      "elapsed_sec": 1.62,
+      "elapsed_sec": 0.26,
       "saved_file": null,
       "error": ""
     },
@@ -2606,7 +2606,7 @@
       "bytes": 1113,
       "valid_count": 58,
       "unique_count": 58,
-      "elapsed_sec": 6.94,
+      "elapsed_sec": 7.17,
       "saved_file": null,
       "error": ""
     },
@@ -2619,7 +2619,7 @@
       "bytes": 910,
       "valid_count": 47,
       "unique_count": 47,
-      "elapsed_sec": 9.27,
+      "elapsed_sec": 0.44,
       "saved_file": null,
       "error": ""
     },
@@ -2632,7 +2632,7 @@
       "bytes": 742,
       "valid_count": 40,
       "unique_count": 40,
-      "elapsed_sec": 10.07,
+      "elapsed_sec": 7.16,
       "saved_file": null,
       "error": ""
     },
@@ -2645,7 +2645,7 @@
       "bytes": 734,
       "valid_count": 38,
       "unique_count": 38,
-      "elapsed_sec": 3.5,
+      "elapsed_sec": 0.94,
       "saved_file": null,
       "error": ""
     },
@@ -2658,7 +2658,7 @@
       "bytes": 733,
       "valid_count": 38,
       "unique_count": 38,
-      "elapsed_sec": 3.26,
+      "elapsed_sec": 0.17,
       "saved_file": null,
       "error": ""
     },
@@ -2671,7 +2671,7 @@
       "bytes": 618,
       "valid_count": 32,
       "unique_count": 32,
-      "elapsed_sec": 1.96,
+      "elapsed_sec": 0.02,
       "saved_file": null,
       "error": ""
     },
@@ -2684,7 +2684,7 @@
       "bytes": 436,
       "valid_count": 21,
       "unique_count": 21,
-      "elapsed_sec": 0.53,
+      "elapsed_sec": 1.28,
       "saved_file": null,
       "error": ""
     },
@@ -2697,7 +2697,7 @@
       "bytes": 244,
       "valid_count": 13,
       "unique_count": 13,
-      "elapsed_sec": 2.47,
+      "elapsed_sec": 0.04,
       "saved_file": null,
       "error": ""
     },
@@ -2710,7 +2710,7 @@
       "bytes": 190,
       "valid_count": 10,
       "unique_count": 10,
-      "elapsed_sec": 2.49,
+      "elapsed_sec": 3.35,
       "saved_file": null,
       "error": ""
     },
@@ -2723,7 +2723,7 @@
       "bytes": 117,
       "valid_count": 6,
       "unique_count": 6,
-      "elapsed_sec": 0.04,
+      "elapsed_sec": 1.73,
       "saved_file": null,
       "error": ""
     },
@@ -2736,7 +2736,7 @@
       "bytes": 96,
       "valid_count": 5,
       "unique_count": 5,
-      "elapsed_sec": 0.06,
+      "elapsed_sec": 3.71,
       "saved_file": null,
       "error": ""
     }
